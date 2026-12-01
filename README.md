@@ -18,6 +18,7 @@ Personal recipe collection.
 
 - [Crispy Edge Pan Pizza](pizza/crispy-edge-pan-pizza.md)
 - [Pizza Hut-Style Pan Pizza](pizza/pizza-hut-style-pan-pizza.md)
+- [No-Knead Liquid Dough Pizza](pizza/no-knead-liquid-dough-pizza.md)
 
 ## Sides
 
